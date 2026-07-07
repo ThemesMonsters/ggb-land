@@ -1,0 +1,13 @@
+/*
+Theme Name: GoGetBooking Landing
+Theme URI: https://gogetthemes.com
+Author: GoGetThemes
+Description: WordPress Themes and Plugins
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+Text Domain: last-landing
+*/
+
+@import url("./styles.css");
