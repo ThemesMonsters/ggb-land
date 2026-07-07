@@ -9,6 +9,4 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-get_header();
-get_template_part('home-page');
-get_footer();
+locate_template('home-page.php', true);

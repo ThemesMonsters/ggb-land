@@ -9,6 +9,8 @@
 if (!defined('ABSPATH')) {
 	exit;
 }
+
+get_header();
 ?>
 
 <section class="hero">
@@ -107,68 +109,6 @@ if (!defined('ABSPATH')) {
 				</div>
 
 			</div>
-				<!-- <div class="hero-devices">
-					<div class="device-desktop">
-						<div class="screen">
-							<span></span>
-						</div>
-					</div>
-					<div class="device-mobile" aria-label="Mobile preview">
-						<div class="notch"></div>
-						<div class="screen">
-							<span></span>
-						</div>
-					</div>
-					<div class="hero-person"></div>
-
-					<div class="float-card float-1">
-						<div class="card-logo-slider">
-							<div class="card-logo"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/woo-logo.png" alt="Visual WooCommerce Booking pluign"></div>
-							<div class="card-logo"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/stripe-logo.png" alt="Visual Stripe Booking plugin"></div>
-						</div>
-						<div class="card-wrap">
-							<i class="bi bi-calendar-check text-brand"></i>
-							<div>
-								<div class="fw-semibold small">Table 12 booked</div>
-								<div class="text-muted" style="font-size:.75rem">Sat 19:30 - 4 guests</div>
-							</div>
-						</div>
-					</div>
-					<div class="float-card float-2">
-						<div class="card-logo-slider">
-							<div class="card-logo"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/woo-logo.png" alt="Visual WooCommerce Booking pluign"></div>
-							<div class="card-logo"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/stripe-logo.png" alt="Visual Stripe Booking plugin"></div>
-						</div>
-						<div class="card-wrap">
-							<i class="bi bi-credit-card-2-front text-success"></i>
-							<div>
-								<div class="fw-semibold small">Deposit paid</div>
-								<div class="text-muted" style="font-size:.75rem">$25.00 via Stripe</div>
-							</div>
-						</div>
-					</div>
-				</div> -->
-
-
-
-
-
-
-
-
-
-
-
-				<!-- <div class="row">
-					<div class="d-flex flex-wrap gap-3 mt-4">
-					<a href="#pricing" class="btn btn-brand btn-lg"><i class="bi bi-download me-2"></i>Get the plugin</a>
-					<a href="#demos" class="btn btn-outline-dark btn-lg"><i class="bi bi-play-circle me-2"></i>See live demos</a>
-				</div>
-				<div class="d-flex align-items-center gap-4 mt-4 small text-muted flex-wrap">
-					<span><i class="bi bi-check2-circle text-brand"></i> Drag &amp; drop Builder</span>
-					<span><i class="bi bi-check2-circle text-brand"></i> Smart Engine</span>
-					<span><i class="bi bi-check2-circle text-brand"></i> Stripe deposits or payments</span>
-				</div> -->
 				</div>
 			</div>
 		</div>
@@ -715,3 +655,6 @@ if (!defined('ABSPATH')) {
 		</div>
 	</div>
 </section>
+
+<?php
+get_footer();

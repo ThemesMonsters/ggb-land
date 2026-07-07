@@ -57,7 +57,8 @@ function last_landing_scripts() {
 	wp_enqueue_style('google-fonts-last-landing', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Jost:wght@400;500;600;700;800&display=swap', array(), null);
 	wp_enqueue_style('bootstrap-last-landing', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css', array(), '5.3.3');
 	wp_enqueue_style('bootstrap-icons-last-landing', 'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css', array(), '1.11.3');
-	wp_enqueue_style('last-landing-style', get_stylesheet_uri(), array('bootstrap-last-landing'), wp_get_theme()->get('Version'));
+	wp_enqueue_style('last-landing-styles', get_template_directory_uri() . '/styles.css', array('bootstrap-last-landing'), wp_get_theme()->get('Version'));
+	wp_enqueue_style('last-landing-style', get_stylesheet_uri(), array('last-landing-styles'), wp_get_theme()->get('Version'));
 
 	wp_enqueue_script('bootstrap-js-last-landing', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js', array(), '5.3.3', true);
 	wp_enqueue_script('last-landing-app', get_template_directory_uri() . '/app.js', array(), wp_get_theme()->get('Version'), true);
